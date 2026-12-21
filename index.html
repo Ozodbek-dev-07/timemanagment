@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./rasmlar/tm-logo-white.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <div class="logo-placeholder">
+                    <img src="./rasmlar/tm-logo.png" style="width: 50px;" alt="">
+                </div>
+                <span class="brand-name">TimeManagement</span>
+            </div>
+            <div class="motto">"Har daqiqa intizom — kelajakdagi erkinlik"</div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <ul class="nav-menu">
+                <li><a href="#author" class="nav-link active"><i class="fas fa-user"></i> Muallif haqida</a></li>
+                <li><a href="#lectures" class="nav-link"><i class="fas fa-book"></i> Ma'ruza darslari</a></li>
+                <li><a href="#presentations" class="nav-link"><i class="fas fa-file-powerpoint"></i> Taqdimotlar</a>
+                </li>
+                <li><a href="#videos" class="nav-link"><i class="fas fa-video"></i> Video darslar</a></li>
+                <li><a href="#tests" class="nav-link"><i class="fas fa-clipboard-check"></i> Topshiriqlar</a></li>
+                <li><a href="#todo" class="nav-link"><i class="fas fa-tasks"></i> Todo List</a></li>
+                <li><a href="#pomodoro" class="nav-link"><i class="fas fa-clock"></i> Pomodoro</a></li>
+                <li><a href="#eysenxauer" class="nav-link"><i class="fas fa-table"></i> Eyzenxauer</a></li>
+                <li><a href="#homework" class="nav-link"><i class="fas fa-pen"></i> Mustaqil ish</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-phone"></i> Aloqa</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Author Section -->
+            <section id="author" class="content-section active">
+                <div class="section-banner">
+                    <h1>Muallif haqida</h1>
+                </div>
+                <div class="author-container">
+                    <div class="author-image">
+                        <img src="./rasmlar/hero.jpg" alt="Muallif rasmi">
+                    </div>
+                    <div class="author-info">
+                        <h2>Tillabayeva Guljahon Ilhomjon qizi </h2>
+                        <h2>Farg’ona davlat texnika universiteti tayanch doktoranti</h2>
+                        <p class="author-position">G.I.Tillabayeva tomonidan <span><b>“Talabalarning mustaqil ta’lim olish konpetentligini rivojlantirishda taym menejment texnologiyasidan foydalanish”</b></span>  uchun yaratilgan web-application</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lectures Section -->
+            <section id="lectures" class="content-section">
+                <div class="section-banner">
+                    <h1>Ma'ruza darslari</h1>
+                </div>
+                <div class="links-container lectures-links">
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>1-dars: Taym menejment texnologiyasi tarixi</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/1-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>2-dars: Vaqtni boshqarishning to‘rt avlodi</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/2-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>3-dars: O‘quv faoliyatida taym menejment texnologiyasining ro‘li</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/3-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>4-dars: Joriy vaqtdan foydalanishni tahlil qilish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/4-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>5-dars: Rejalashtirish va ustuvorliklarni belgilash</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/5-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>6-dars: Ish joyini tashkil etish va vazifalar</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/6-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>7-dars: Vaqt bloklarini yaratish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/7-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>8-dars: Kechiktirishni yengish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/8-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>9-dars: Taym menejment texnologiyasini rivojlantiruvchi metod va mashqlar</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/9-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>10-dars: Vaqt unumdorligini oshirish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/10-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>11-dars: O‘z-o‘zini rivojlantirish va boshqarish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/11-mavzu.docx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-word"></i>
+                            <span>12-dars: “Yutuq-yutuq” menejmenti</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./lessons/12-mavzu.docx">Yuklab olish</a>
+                    </div>
+                </div>
+                
+            </section>
+
+            <!-- Presentations Section -->
+            <section id="presentations" class="content-section">
+                <div class="section-banner">
+                    <h1>Taqdimotlar</h1>
+                </div>
+                <div class="links-container lectures-links">
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>1-dars: Taym menejment texnologiyasi tarixi</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Taym menejment texnalogiyasi tarixi.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>2-dars: Vaqtni boshqarishning to‘rt avlodi</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Vaqtni boshqarishning 4 avlodi.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>3-dars: O‘quv faoliyatida taym menejment texnologiyasining ro‘li</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/O'quv_faoliyatida_taym_menejment_texnalogiyasining_ro'li.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>4-dars: Joriy vaqtdan foydalanishni tahlil qilish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Joriy vaqtdan foydalanish tahlil qilish.pdf">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>5-dars: Rejalashtirish va ustuvorliklarni belgilash</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Rejalashtirish va ustunvorlikni belgilash.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>6-dars: Ish joyini tashkil etish va vazifalar</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Ish-joyini-tashkil-etish-va-vazifalar.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>7-dars: Vaqt bloklarini yaratish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Vaqt Bloklari.pptm">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>8-dars: Kechiktirishni yengish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Kechiktirishni yengish va vaqt bloklari.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>9-dars: Taym menejment texnologiyasini rivojlantiruvchi metod va mashqlar</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/TAYM_MENEJMENT_TEXNOLOGIYASINI_RIVOJLANTIRUVCHI_METOD_VA_TEXNIKALAR.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>10-dars: Vaqt unumdorligini oshirish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Vaqt_Unumdorligini_Oshirish_Samarali_Boshqaruv_va_Amaliy_Yondashuvlar.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>11-dars: O‘z-o‘zini rivojlantirish va boshqarish</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Vaqt_Unumdorligini_Oshirish_Samarali_Boshqaruv_va_Amaliy_Yondashuvlar.pptx">Yuklab olish</a>
+                    </div>
+                    <div class="resource-link lecture-link">
+                        <div class="lecture-card-wrapper">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span>12-dars: “Yutuq-yutuq” menejmenti</span>
+                        </div>
+                        <a class="lecture-btn" target="_blank" href="./taqdimotlar/Vaqt_Unumdorligini_Oshirish_Samarali_Boshqaruv_va_Amaliy_Yondashuvlar.pptx">Yuklab olish</a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Videos Section -->
+            <section id="videos" class="content-section">
+                <div class="section-banner">
+                    <h1>Video darslar</h1>
+                </div>
+                <div class="videos-grid">
+                    <div class="video-item">
+                    <iframe src="https://www.youtube.com/embed/xgp6eELYY1M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                    <h3>10 Time Management Tips to Boost Your Productivity</h3>
+                    </div>
+                    <div class="video-item">
+                    <iframe src="https://www.youtube.com/embed/hSGt_rhu49U" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                    <h3>How to Be So Productive it Feels ILLEGAL</h3>
+                    </div>
+                    <div class="video-item">
+                    <iframe src="https://www.youtube.com/embed/VUk6LXRZMMk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                    <h3>How to Manage Your Time Better</h3>
+                    </div>
+                    <div class="video-item">
+                    <iframe src="https://www.youtube.com/embed/96a9TBg6YPw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                    <h3>Vaqtni boshqarish uchun nima qilish kerak?</h3>
+                    </div>
+                    <div class="video-item">
+                    <iframe src="https://www.youtube.com/embed/3IlDLHESRcY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                    <h3>Time Management - Aziz Rahimov</h3>
+                    </div>
+                    <div class="video-item">
+                    <iframe src="https://www.youtube.com/embed/hdUASwJeiro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                    </iframe>
+                    <h3>Vaqtdan unumli foydalanisizmi? Time managementning 7 usuli!</h3>
+                    </div>
+                    
+                </div>
+                
+            </section>
+
+            <!-- Tests Section -->
+            <section id="tests" class="content-section">
+                <div class="section-banner">
+                    <h1>Mustaqil ta'lim topshiriqlari</h1>
+                </div>
+                <div class="homework-content">
+                    <div class="homework-item">
+                        <h3>1-topshiriq:</h3>
+                        <p>Taym menejment texnologiyasiga berilgan ta’riflardan foydalanib o‘z mualliflik ta’rifingizni bering.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>2-topshiriq: </h3>
+                        <p>PIN taqvimi yordamida o‘zingizning bir kunlik va bir haftalik vaqtingizni nimalarga sarflayotganingizni hisoblang.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>3-topshiriq: </h3>
+                        <p>Eyzenxauzer matrisasidan foydalanib vazifalar ro‘yhatingizni tuzing.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>4-topshiriq: </h3>
+                        <p>Pareto tamoyili asosida muhim maqsad belgilang va unda erishish jarayonida 80/20 nisbatidan foydalaning</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>5-topshiriq: </h3>
+                        <p>Elektron kundalik yordamida bir kunlik rejangizni yarating. “Notion” dasturidan foydalaning. <a href="https://www.notion.so/Getting-Started-79dc1ef813384bf9ab9fef8d2f8bbe03">https://www.notion.so/Getting-Started-79dc1ef813384bf9ab9fef8d2f8bbe03</a> </p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>6-topshiriq: </h3>
+                        <p>O‘z maqsadingizni amalga oshirishga to‘sqinlik qilayotgan yoki kechiktirishga sabab bo‘layotgan holatlarni aniqlang va jadval ko‘rishida  tasvirlang.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>7-topshiriq: </h3>
+                        <p>SMART metodidan foydalanib aniq maqsadga erishish strategiyasini tuzing</p>
+                    </div>
+                    
+                    <div class="homework-item">
+                        <h3>8-topshiriq: </h3>
+                        <p>ABCD metodidan foydalanib bir kunlik ish  faoliyatingizni rejalashtiring.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>9-topshiriq: </h3>
+                        <p>O‘quv faoliyatingiz davomida berilgan vazifani bajarish uchun Pomidoro metodidan foydalaning va bajarilgan ishlar ro‘yhatini topshiring. </p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>10-topshiriq: </h3>
+                        <p><a href="https://forms.gle/mxrDuEegy6cvM9wY8">https://forms.gle/mxrDuEegy6cvM9wY8</a>  google so‘rovnomada ishtirok eting va bilimlaringizni mustahkamlang</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>11-topshiriq: </h3>
+                        <p>O‘quv jarayonida yuqori salohiyatli, bilimdon talaba bo‘lish uchun aniq maqsad belgilab, o‘z maqsadingizni “Filni yeyaveringlar” texnikasi asosida takomillashtiring.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>12-topshiriq: </h3>
+                        <p>Vaqtni samarali boshqarish uchun qanday metod va texnikalar rioya qilishingiz va ularning qo‘llanilishi haqida jadval asosida hisobot tayyorlang.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>13-topshiriq: </h3>
+                        <p>“Vakolatlarni topshirish” texnikasidan foydalangan holda o‘zingiz qiladigan topshiriqlar va kimgadur beriladigan ishlar jadvalini tuzing. </p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>14-topshiriq: </h3>
+                        <p>Vaqt unumdorligini oshirish uchun o‘z strategiyangizni ishlab chiqing.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>15-topshiriq: </h3>
+                        <p>O‘z maqsadingizga erishish uchun intellekt-kart quring.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>16-topshiriq: </h3>
+                        <p>Bir oylik harakatlaringiz uchun “Getting things done” tizimini joriy eting.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>17-topshiriq: </h3>
+                        <p>O‘z-o‘zingizni rivojlantirish uchu harakatlar strategiyasi tuzing.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>18-topshiriq: </h3>
+                        <p>“Yutuq-yutuq” menejmenti yordamida o‘qituvchi va talabalar uchun foydali kontekts yarating.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>19-topshiriq: </h3>
+                        <p>RescueTime dasturi orqali vazifalaringizni rejalashtiring va bajarilgan ishlar bo‘yicha hisobot topshiring. <a href="https://desklog.io/get-started-now?gad_source=1&gclid=CjwKCAjw5Ky1BhAgEiwA5jGujk3vsjN1pMt_I7PQvhE5t2j68xfg5wIgcTAvNe4TefXy1LX1MeVGwBoCXLwQAvD_BwE ">https://desklog.io/get-started-now?gad_source=1&gclid=CjwKCAjw5Ky1BhAgEiwA5jGujk3vsjN1pMt_I7PQvhE5t2j68xfg5wIgcTAvNe4TefXy1LX1MeVGwBoCXLwQAvD_BwE </a>
+                        
+                        </p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>20-topshiriq: </h3>
+                        <p>Timeular dasturi orqali bajarilgan ishlar hisobotingizni Excel va Pdf ko‘rinishda taqdim eting. <a target="_blank" href="https://timeular.com/">https://timeular.com/</a></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Todo List Section -->
+            <section id="todo" class="content-section">
+                <div class="section-banner">
+                    <h1>Todo List</h1>
+                </div>
+                <div class="todo-container">
+                    <div class="todo-controls">
+                        <div class="todo-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-list"></i>
+                                <span>Jami: <strong id="totalTasks">0</strong></span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Bajarilgan: <strong id="completedTasks">0</strong></span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Kutilmoqda: <strong id="activeTasks">0</strong></span>
+                            </div>
+                        </div>
+                        <select id="todoFilter" class="todo-select">
+                            <option value="all">Hammasi</option>
+                            <option value="active">Bajarilmagan</option>
+                            <option value="completed">Bajarilgan</option>
+                        </select>
+                    </div>
+                    <div class="todo-input-group">
+                        <div class="todo-input-wrapper">
+                            <i class="fas fa-pen todo-input-icon"></i>
+                            <input type="text" id="todoInput" placeholder="Yangi vazifa qo'shing..." class="todo-input">
+                        </div>
+                        <button class="btn-gradient" id="addTodo">
+                            <i class="fas fa-plus"></i> Qo'shish
+                        </button>
+                    </div>  
+                    <ul id="todoList" class="todo-list"></ul>
+                </div>
+            </section>
+
+            <!-- Pomodoro Section -->
+            <section id="pomodoro" class="content-section">
+                <div class="section-banner">
+                    <h1>Pomodoro Texnikasi</h1>
+                </div>
+                    <div class="pomodoro-container">
+                        <div class="pomodoro-settings">
+                            <div class="time-input-group">
+                                <label><i class="fas fa-brain"></i> Fokus vaqti (daqiqa):</label>
+                                <input type="number" id="focusTime" min="15" max="60" value="25" class="time-input">
+                            </div>
+                            <div class="time-input-group">
+                                <label><i class="fas fa-coffee"></i> Tanaffus vaqti (daqiqa):</label>
+                                <input type="number" id="breakTime" min="5" max="30" value="5" class="time-input">
+                            </div>
+                        </div>
+                        <div class="pomodoro-display">
+                            <div class="timer-circle">
+                                <div class="timer-display" id="timerDisplay">25:00</div>
+                            </div>
+                            <div class="timer-status" id="timerStatus">Tayyor</div>
+                        </div>
+                        <div class="pomodoro-controls">
+                            <button class="btn-gradient" id="startTimer">
+                                <i class="fas fa-play"></i> Boshlash
+                            </button>
+                            <button class="btn-gradient" id="pauseTimer">
+                                <i class="fas fa-pause"></i> Pauza
+                            </button>
+                            <button class="btn-gradient" id="resetTimer">
+                                <i class="fas fa-redo"></i> Qayta boshlash
+                            </button>
+                        </div>
+                    </div>
+            </section>
+
+            <!-- Eisenhower Matrix Section -->
+            <section id="eysenxauer" class="content-section">
+                <div class="section-banner">
+                    <h1>Eyzenxauer Matritsasi</h1>
+                </div>
+                <div class="eisenhower-container">
+                    <div class="eisenhower-info">
+                        <h2>Eyzenxauer Matritsasi nima?</h2>
+                        <p>Eyzenxauer Matritsasi (yoki Muhimlik-Shoshilinchlik Matritsasi) - bu vazifalarni to'rtta toifaga bo'lib, ularni ustuvorlik asosida boshqarishga yordam beradigan vaqtni boshqarish vositasi.</p>
+
+                        <div class="matrix-legend">
+                            <div class="legend-item urgent-important">
+                                <h3>1. Shoshilinch va Muhim</h3>
+                                <p>Darhol bajarish kerak bo'lgan vazifalar. Inqirozlar, muddati o'tgan ishlar.</p>
+                            </div>
+                            <div class="legend-item important-not-urgent">
+                                <h3>2. Muhim, lekin Shoshilinch emas</h3>
+                                <p>Rejalashtirish va rivojlanish uchun vaqt ajrating. Uzoq muddatli maqsadlar.</p>
+                            </div>
+                            <div class="legend-item urgent-not-important">
+                                <h3>3. Shoshilinch, lekin Muhim emas</h3>
+                                <p>Boshqalarga topshirish mumkin. Chalg'ituvchi qo'ng'iroqlar va uchrashuvlar.</p>
+                            </div>
+                            <div class="legend-item not-urgent-not-important">
+                                <h3>4. Na Shoshilinch, na Muhim</h3>
+                                <p>Imkon qadar kamaytiring yoki yo'q qiling. Vaqt isrofi.</p>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div class="eisenhower-matrix">
+                        <div class="matrix-header">
+                            <div class="matrix-label-top"></div>
+                            <div class="matrix-label-top">Shoshilinch</div>
+                            <div class="matrix-label-top">Shoshilinch emas</div>
+                        </div>
+                        <div class="matrix-row">
+                            <div class="matrix-label-side">Muhim</div>
+                            <div class="matrix-cell urgent-important">
+                                <h4>1. Darhol bajaring</h4>
+                                <textarea placeholder="Vazifalarni kiriting..." class="matrix-textarea"></textarea>
+                            </div>
+                            <div class="matrix-cell important-not-urgent">
+                                <h4>2. Rejalashtiring</h4>
+                                <textarea placeholder="Vazifalarni kiriting..." class="matrix-textarea"></textarea>
+                            </div>
+                        </div>
+                        <div class="matrix-row">
+                            <div class="matrix-label-side">Muhim emas</div>
+                            <div class="matrix-cell urgent-not-important">
+                                <h4>3. Topshiring</h4>
+                                <textarea placeholder="Vazifalarni kiriting..." class="matrix-textarea"></textarea>
+                            </div>
+                            <div class="matrix-cell not-urgent-not-important">
+                                <h4>4. Yo'q qiling</h4>
+                                <textarea placeholder="Vazifalarni kiriting..." class="matrix-textarea"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Homework Section -->
+            <section id="homework" class="content-section">
+                <div class="section-banner">
+                    <h1>Mustaqil ish</h1>
+                </div>
+                <div class="homework-content">
+                    <h2>Mustaqil ta'lim olish uchun topshiriqlar</h2>
+
+                    <div class="homework-item">
+                        <h3>1-topshiriq: Vaqt jurnali yuritish</h3>
+                        <p>Bir hafta davomida har kuni qancha vaqt qaysi faoliyatga sarflaganingizni qayd qiling.
+                            Natijalarni tahlil qiling va vaqtingizni qayerda tejash mumkinligini aniqlang.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>2-topshiriq: Kunlik rejalashtirish</h3>
+                        <p>Har kuni kechqurun ertangi kun uchun aniq reja tuzing. Vazifalarni muhimlik darajasiga ko'ra
+                            tartiblang va ularni bajarishga ketadigan vaqtni taxmin qiling.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>3-topshiriq: Pomodoro texnikasini qo'llash</h3>
+                        <p>Bir hafta davomida Pomodoro texnikasidan foydalanib dars tayyorlang. Har kuni kamida 4 ta
+                            Pomodoro sikli bajaring va natijalarni qayd eting.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>4-topshiriq: Maqsadlar belgilash</h3>
+                        <p>SMART metodologiyasi asosida bir oylik, uch oylik va yillik maqsadlaringizni belgilang. Har
+                            bir maqsad uchun aniq ko'rsatkichlar va muddat qo'ying.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>5-topshiriq: Chalg'ituvchilarni kamaytirish</h3>
+                        <p>Dars paytida sizni chalg'ituvchi omillarni aniqlang va ularni kamaytirish uchun strategiya
+                            ishlab chiqing. Bir hafta davomida strategiyani qo'llab, natijalarni baholang.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>6-topshiriq: O'rganish texnikalarini taqqoslash</h3>
+                        <p>Turli o'rganish texnikalarini (masalan, Feynman texnikasi, mind mapping, flashcards) sinab
+                            ko'ring va o'zingizga eng mos keladiganini aniqlang.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>7-topshiriq: Haftalik sharh</h3>
+                        <p>Har hafta yakunida o'tgan haftani tahlil qiling: nima yaxshi amalga oshdi, nimani yaxshilash
+                            kerak va keyingi hafta uchun qanday o'zgarishlar kiritish kerak.</p>
+                    </div>
+
+                    <div class="homework-item">
+                        <h3>8-topshiriq: Energiya menejment</h3>
+                        <p>Kuningiz davomida energiya darajangizni kuzating va eng ko'p energiyaga ega bo'lgan
+                            vaqtingizda eng muhim vazifalarni bajarishni rejalashtiring.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="content-section">
+                <div class="section-banner">
+                    <h1>Aloqa</h1>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+998901615773">+998 90 161 57 73</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sobirjonovaguljahon1998@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Farg'ona, O'zbekiston</span>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.405910694223!2d71.7707442747352!3d40.42200995532004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38bb82d713bba655%3A0xd9b610b729b574fb!2sFerghana%20polytechnic%20institute!5e0!3m2!1sen!2s!4v1768388307032!5m2!1sen!2s" width="100%" height="300px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 TimeManagement. Barcha huquqlar himoyalangan.</p>
+            <div class="social-links">
+                <a href="https://t.me/guljahontillabayeva"><i class="fab fa-telegram"></i></a>
+                <a href="https://www.instagram.com/guljahontillabayeva                                      "><i class="fab fa-instagram"></i></a>
+                <!-- <a href="#"><i class="fab fa-youtube"></i></a> -->
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
